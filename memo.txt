@@ -1,9 +1,0 @@
-SourceTree - git의 GLI 버전
-git - 기록
-github - 공유 저장소
-
-파일을 수정 후 -> SourceTree or Git bash 
--> 수정 된 파일 확인 -> stage 올리기 
--> 커밋 메시지 작성 후 커밋 -> 원격 저장소에 push
-
-
